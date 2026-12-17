@@ -81,6 +81,7 @@
 
 		cvp_secure_nonpixel_cb {
 			compatible = "qcom,msm-cvp,context-bank";
+			status = "disabled";
 			label = "cvp_sec_nonpixel";
 			iommus =
 				<&apps_smmu 0x1924 0x0000>;
@@ -92,6 +93,7 @@
 
 		cvp_secure_pixel_cb {
 			compatible = "qcom,msm-cvp,context-bank";
+			status = "disabled";
 			label = "cvp_sec_pixel";
 			iommus =
 				<&apps_smmu 0x1923 0x0000>;
